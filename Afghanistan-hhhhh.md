@@ -1,0 +1,2 @@
+Afghanistan, officially the Islamic Emirate of Afghanistan, is a landlocked country located at the crossroads of Central and South Asia. [Wikipedia](https://en.wikipedia.org/wiki/Afghanistan)
+ Afghan : afghani
