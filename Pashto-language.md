@@ -1,0 +1,1 @@
+Ha hahahahahahah Pashto is world International language
